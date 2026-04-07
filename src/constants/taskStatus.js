@@ -1,0 +1,1 @@
+export const TASK_STATUS_OPTIONS = ['TODO', 'IN_PROGRESS', 'DONE', 'BLOCKED']
